@@ -1,0 +1,16 @@
+{
+  "name": "روز زن مبارک فاطمه",
+  "short_name": "برای فاطمه",
+  "description": "یه سورپرایز مخصوص فاطمه",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff1f5",
+  "theme_color": "#f2557d",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
